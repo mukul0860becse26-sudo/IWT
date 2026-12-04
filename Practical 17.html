@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 33-34: CSS Transforms, Transitions &amp; Animations</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 40px; background: #0f172a; color: #fff; }
 
+        /* Keyframe Animation */
+        @keyframes pulseBadge {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            50% { transform: scale(1.06); box-shadow: 0 0 0 12px rgba(239, 68, 68, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        .animated-badge {
+            display: inline-block;
+            background: #ef4444;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            animation: pulseBadge 2s infinite;
+            margin-bottom: 30px;
+        }
+
+        /* Card with Transition & Transform */
+        .interactive-card {
+            background: #1e293b;
+            width: 320px;
+            margin: 0 auto 30px;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .interactive-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(56, 189, 248, 0.3);
+        }
+
+        .interactive-card img {
+            border-radius: 50%;
+            transition: transform 0.5s ease;
+        }
+        .interactive-card:hover img {
+            transform: rotate(360deg);
+        }
+
+        /* Button Transition */
+        .action-btn {
+            background: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 12px 24px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        .action-btn:hover {
+            background: #7dd3fc;
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-badge">LIVE: Keyframe Pulse Animation</div>
+
+    <div class="interactive-card">
+        <img src="https://via.placeholder.com/90/38bdf8/0f172a?text=CSE" alt="CSE Logo">
+        <h2>Mukul Sharma</h2>
+        <p>Roll No: 2610990860</p>
+        <p>Hover over this card to trigger <code>translateY</code>, <code>scale</code>, and image <code>rotate</code> transitions!</p>
+        <button class="action-btn">Explore Animations</button>
+    </div>
+</body>
+</html>
