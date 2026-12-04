@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 31-32: Pseudo-Classes &amp; Pseudo-Elements</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; padding: 30px; background: #f4f4f9; }
+        
+        /* Pseudo-elements ::before and ::after */
+        h1::before {
+            content: "★ ";
+            color: #d97706;
+        }
+        h1::after {
+            content: " [Verified CSE Portal]";
+            font-size: 0.9rem;
+            background: #dc2626;
+            color: #fff;
+            padding: 3px 8px;
+            border-radius: 4px;
+            vertical-align: middle;
+        }
 
+        blockquote {
+            position: relative;
+            background: #fff;
+            padding: 20px 30px;
+            border-left: 4px solid #2563eb;
+            font-style: italic;
+        }
+        blockquote::before {
+            content: "“";
+            font-size: 3rem;
+            color: #2563eb;
+            position: absolute;
+            left: 8px;
+            top: -5px;
+        }
+
+        /* Pseudo-classes :nth-child, :hover, :focus */
+        ul.styled-list { list-style: none; padding: 0; max-width: 500px; }
+        ul.styled-list li { padding: 12px; border: 1px solid #ddd; transition: 0.2s; }
+        ul.styled-list li:nth-child(odd) { background-color: #e0e7ff; }
+        ul.styled-list li:nth-child(even) { background-color: #ffffff; }
+        ul.styled-list li:hover { background-color: #c7d2fe; transform: translateX(6px); }
+
+        input:focus {
+            border: 2px solid #2563eb;
+            background-color: #eff6ff;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mukul Sharma (2610990860)</h1>
+
+    <blockquote>
+        Pseudo-elements let you style specific parts of an element or inject decorative content via CSS alone.
+    </blockquote>
+
+    <h3>Course Checklist (Hover &amp; Zebra Striping via :nth-child)</h3>
+    <ul class="styled-list">
+        <li>HTML5 Semantic Structure</li>
+        <li>CSS3 Box Model &amp; Flexbox</li>
+        <li>Pseudo-classes &amp; Pseudo-elements</li>
+        <li>Bootstrap 5 Grid System</li>
+    </ul>
+
+    <p>
+        <label>Click to test <code>:focus</code> pseudo-class: </label>
+        <input type="text" value="Mukul0860.becse26@chitkara.edu.in" size="35">
+    </p>
+</body>
+</html>
