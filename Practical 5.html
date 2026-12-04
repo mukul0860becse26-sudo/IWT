@@ -1,1 +1,74 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal - Chitkara University</title>
+</head>
+<body>
+    <h1>Chitkara University Student Registration Portal</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Registration Details</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" value="Mukul Sharma">
+            </p>
+
+            <p>
+                <label for="rollno">Roll Number:</label><br>
+                <input type="text" id="rollno" name="rollno" value="2610990860">
+            </p>
+
+            <p>
+                <label for="email">University Email:</label><br>
+                <input type="text" id="email" name="email" value="Mukul0860.becse26@chitkara.edu.in">
+            </p>
+
+            <p>
+                <label for="password">Portal Password:</label><br>
+                <input type="password" id="password" name="password" placeholder="Enter password">
+            </p>
+
+            <p>
+                Gender:<br>
+                <input type="radio" id="male" name="gender" value="Male" checked>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </p>
+
+            <p>
+                <label for="branch">Department / Branch:</label><br>
+                <select id="branch" name="branch">
+                    <option value="CSE" selected>Computer Science &amp; Engineering (CSE)</option>
+                    <option value="ECE">Electronics &amp; Communication Engineering</option>
+                    <option value="ME">Mechanical Engineering</option>
+                </select>
+            </p>
+
+            <p>
+                Technical Interests:<br>
+                <input type="checkbox" id="web" name="skills" value="WebDev" checked>
+                <label for="web">Web Development</label>
+                <input type="checkbox" id="ai" name="skills" value="AI">
+                <label for="ai">Artificial Intelligence</label>
+                <input type="checkbox" id="cloud" name="skills" value="Cloud">
+                <label for="cloud">Cloud Computing</label>
+            </p>
+
+            <p>
+                <label for="address">Residential Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your complete address..."></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Register Student</button>
+                <button type="reset">Clear Form</button>
+            </p>
+        </fieldset>
+    </form>
+</body>
