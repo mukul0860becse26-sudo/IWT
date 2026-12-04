@@ -1,1 +1,199 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukul Sharma | CSE Portfolio &amp; Web Tech Mini Project (26CSE0106)</title>
+    <meta name="description" content="Complete responsive web technology mini project by Mukul Sharma (2610990860), B.E. CSE, Chitkara University.">
+    <meta name="keywords" content="Mukul Sharma, 2610990860, Chitkara University, 26CSE0106, Web Technologies">
+    <meta name="author" content="Mukul Sharma">
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-section {
+            background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 100%);
+            color: #ffffff;
+            padding: 80px 0;
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #b91c1c;
+            margin: 10px auto 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Accessible Skip Link -->
+    <a href="#main-content" class="visually-hidden-focusable p-2 bg-dark text-white">Skip to main content</a>
+
+    <!-- Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Main Navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MUKUL SHARMA <span class="badge bg-danger ms-1">CSE '26</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#labs">Lab Showcase</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Mukul Sharma</h1>
+            <p class="lead mb-2">Bachelor of Engineering — Computer Science &amp; Engineering</p>
+            <p class="mb-4">Chitkara University | Roll No: <strong>2610990860</strong> | Course: <strong>26CSE0106</strong></p>
+            <a href="#labs" class="btn btn-light btn-lg fw-semibold me-2">View Lab Projects</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- About Section -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold section-title mb-4">Academic Profile</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-md-8 mx-auto text-center">
+                        <p class="fs-5 text-muted">
+                            I am a first-year Computer Science &amp; Engineering student at <strong>Chitkara University</strong>. 
+                            This responsive web application integrates semantic HTML5, modern CSS3 animations, UI/UX accessibility standards, 
+                            and the Bootstrap 5 mobile-first grid system developed under <em>Introduction to Web Technologies (26CSE0106)</em>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Course Outcomes Section -->
+        <section id="skills" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold section-title mb-4">Technical Competencies</h2>
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <h5 class="fw-bold text-danger">HTML5 &amp; SEO</h5>
+                            <small class="text-muted">Semantic Tags, Forms &amp; Meta</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <h5 class="fw-bold text-primary">CSS3 &amp; Flexbox</h5>
+                            <small class="text-muted">Responsive Media Queries</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <h5 class="fw-bold text-success">Bootstrap 5</h5>
+                            <small class="text-muted">12-Col Grid &amp; Components</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <h5 class="fw-bold text-dark">DevTools &amp; Git</h5>
+                            <small class="text-muted">W3C Validation &amp; GH Pages</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lab Modules Showcase -->
+        <section id="labs" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold section-title mb-4">26CSE0106 Lab Milestones</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 project-card">
+                            <div class="card-body">
+                                <span class="badge bg-danger mb-2">Labs 1–16</span>
+                                <h5 class="card-title">HTML5 &amp; Semantic Web</h5>
+                                <p class="card-text text-muted">Built personal profiles, department portals, multimedia pages, validated registration forms, and SEO meta structures.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 project-card">
+                            <div class="card-body">
+                                <span class="badge bg-primary mb-2">Labs 17–34</span>
+                                <h5 class="card-title">UI/UX &amp; Modern CSS3</h5>
+                                <p class="card-text text-muted">Implemented WCAG accessibility, box-model cards, Flexbox catalogues, responsive media queries, and keyframe animations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 project-card">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2">Labs 35–60</span>
+                                <h5 class="card-title">Bootstrap 5 &amp; Deployment</h5>
+                                <p class="card-text text-muted">Engineered mobile-first Bootstrap interfaces, audited Lighthouse performance, and deployed live on GitHub Pages.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold section-title mb-4">Get In Touch</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <div class="card shadow-sm p-4">
+                            <form onsubmit="event.preventDefault(); document.getElementById('formAlert').classList.remove('d-none');">
+                                <div class="mb-3">
+                                    <label for="cName" class="form-label fw-semibold">Your Name</label>
+                                    <input type="text" class="form-control" id="cName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="cEmail" class="form-label fw-semibold">Email Address</label>
+                                    <input type="email" class="form-control" id="cEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="cMsg" class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control" id="cMsg" rows="3" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-danger w-100">Send Message</button>
+                            </form>
+                            <div id="formAlert" class="alert alert-success mt-3 d-none" role="alert">
+                                Thank you! Your message has been sent to <strong>Mukul0860.becse26@chitkara.edu.in</strong>.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Mukul Sharma (Roll No: 2610990860) | B.E. CSE, Chitkara University</p>
+            <small class="text-secondary">Official Email: Mukul0860.becse26@chitkara.edu.in</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
