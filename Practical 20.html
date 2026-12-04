@@ -1,1 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 39-40: Validated &amp; Fixed College Webpage</title>
+    <style>
+        /* Fixed invalid property 'colr' -> 'color' and added missing semicolons */
+        .header-box {
+            background-color: #b71c1c;
+            color: #ffffff;
+            padding: 16px;
+            text-align: center;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #f1f5f9;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header-box">
+        <h1>Chitkara University CSE Department</h1>
+    </header>
 
+    <!-- Fixed broken dead links by pointing to valid section anchors -->
+    <nav class="nav-links">
+        <a href="#about">About Department</a>
+        <a href="#student">Student Info</a>
+    </nav>
+
+    <main style="padding: 20px;">
+        <section id="about">
+            <h2>About CSE</h2>
+            <p>All HTML tags are properly closed and nested.</p>
+        </section>
+        <section id="student">
+            <h2>Validated By</h2>
+            <p>Mukul Sharma (2610990860) — Verified via W3C Markup &amp; CSS Validator.</p>
+        </section>
+    </main>
+</body>
+</html>
