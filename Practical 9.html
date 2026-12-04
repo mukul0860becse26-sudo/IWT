@@ -1,1 +1,77 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal - Chitkara University</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #111; background: #fff; margin: 0; }
+        /* Keyboard Skip Link */
+        .skip-link { position: absolute; top: -40px; left: 0; background: #000; color: #fff; padding: 8px; z-index: 100; }
+        .skip-link:focus { top: 0; }
+        /* High-Contrast Focus Indicator */
+        a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid #005fcc; outline-offset: 2px; }
+        header { background: #8b0000; color: #fff; padding: 16px 24px; }
+        nav ul { list-style: none; padding: 0; display: flex; gap: 20px; }
+        nav a { color: #fff; font-weight: bold; }
+        main { max-width: 900px; margin: 20px auto; padding: 0 20px; }
+        .form-group { margin-bottom: 16px; }
+        label { display: block; font-weight: bold; }
+        input, textarea { width: 100%; max-width: 500px; padding: 8px; border: 2px solid #555; }
+        button { background: #8b0000; color: #fff; padding: 10px 20px; border: none; font-size: 1rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip directly to main content</a>
+
+    <header role="banner">
+        <h1>Chitkara University Accessible Student Portal</h1>
+        <nav aria-label="Primary Student Navigation">
+            <ul>
+                <li><a href="#student-info">Student Record</a></li>
+                <li><a href="#support-form">Accessibility &amp; Support Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section id="student-info" aria-labelledby="info-heading">
+            <h2 id="info-heading">Verified Student Profile</h2>
+            <img src="https://via.placeholder.com/100x100/8b0000/ffffff?text=MS" 
+                 alt="Profile avatar initials MS for Mukul Sharma" width="100" height="100">
+            <p><strong>Student Name:</strong> Mukul Sharma</p>
+            <p><strong>Roll Number:</strong> 2610990860</p>
+            <p><strong>Email:</strong> Mukul0860.becse26@chitkara.edu.in</p>
+        </section>
+
+        <section id="support-form" aria-labelledby="form-heading">
+            <h2 id="form-heading">Accessible Request Form</h2>
+            <form aria-describedby="form-instructions">
+                <p id="form-instructions">All fields marked with an asterisk (*) are required.</p>
+
+                <div class="form-group">
+                    <label for="acc-roll">Roll Number *</label>
+                    <input type="text" id="acc-roll" name="roll" value="2610990860" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="acc-email">Email Address *</label>
+                    <input type="email" id="acc-email" name="email" value="Mukul0860.becse26@chitkara.edu.in" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="acc-msg">Support Message *</label>
+                    <textarea id="acc-msg" name="message" rows="4" required aria-required="true"></textarea>
+                </div>
+
+                <button type="submit">Submit Accessible Form</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo" style="padding: 16px 24px; background: #eee; margin-top: 30px;">
+        <p>WCAG 2.1 AA Compliant Portal | Chitkara University CSE</p>
+    </footer>
+</body>
+</html>
